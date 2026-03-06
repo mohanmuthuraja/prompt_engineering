@@ -1,0 +1,13 @@
+Rules:
+Rule 1 : Deletion Flag Materials
+Field : Deletion Flag
+Check : if material is flagged for deletion
+Rule 2 : invalid materials due to material type
+Field : Material type
+check : material type other than ROH and HALB are invalid 
+Rule 3 : Empty Material Group
+field : material group
+check : if material group is null or blank, then mark as failed with message " Material group is mandatory"
+
+Add final column as Preload Errors and maintain the data validation error messages
+
